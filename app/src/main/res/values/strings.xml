@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">PayHook</string>
+    <string name="app_tagline">Alternatif Payment Gateway Gratis</string>
+    <string name="app_description">Ubah notifikasi pembayaran menjadi webhook otomatis. Tanpa biaya, tanpa registrasi payment gateway.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_webhooks">Webhook</string>
+    <string name="nav_activity">Aktivitas</string>
+    <string name="nav_settings">Pengaturan</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">Dashboard</string>
+    <string name="home_today">Hari Ini</string>
+    <string name="home_total_received">Total Diterima</string>
+    <string name="home_success">Berhasil</string>
+    <string name="home_failed">Gagal</string>
+    <string name="home_total">Total</string>
+    <string name="home_recent_activity">Aktivitas Terbaru</string>
+    <string name="home_no_activity">Belum ada aktivitas</string>
+    <string name="home_service_active">Service Aktif</string>
+    <string name="home_service_inactive">Service Tidak Aktif</string>
+    <string name="home_enable_service">Aktifkan akses notifikasi untuk mulai memantau pembayaran</string>
+    <string name="home_open_settings">Buka Pengaturan</string>
+
+    <!-- Webhook -->
+    <string name="webhook_title">Daftar Webhook</string>
+    <string name="webhook_add">Tambah Webhook</string>
+    <string name="webhook_edit">Edit Webhook</string>
+    <string name="webhook_name">Nama Webhook</string>
+    <string name="webhook_name_hint">contoh: Server Utama</string>
+    <string name="webhook_url">URL Endpoint</string>
+    <string name="webhook_url_hint">https://example.com/api/webhook</string>
+    <string name="webhook_token">Token Autentikasi</string>
+    <string name="webhook_token_hint">Token akan dikirim di header</string>
+    <string name="webhook_generate_token">Generate Token</string>
+    <string name="webhook_auth_type">Tipe Autentikasi</string>
+    <string name="webhook_auth_bearer">Bearer Token</string>
+    <string name="webhook_auth_api_key">API Key</string>
+    <string name="webhook_auth_basic">Basic Auth</string>
+    <string name="webhook_auth_none">Tanpa Auth</string>
+    <string name="webhook_header_name">Nama Header</string>
+    <string name="webhook_header_hint">contoh: Authorization</string>
+    <string name="webhook_test">Test Webhook</string>
+    <string name="webhook_testing">Mengirim test...</string>
+    <string name="webhook_test_success">Test berhasil! Response: %d</string>
+    <string name="webhook_test_failed">Test gagal: %s</string>
+    <string name="webhook_save">Simpan</string>
+    <string name="webhook_delete">Hapus Webhook</string>
+    <string name="webhook_delete_confirm">Yakin ingin menghapus webhook \"%s\"?</string>
+    <string name="webhook_enabled">Aktif</string>
+    <string name="webhook_disabled">Nonaktif</string>
+    <string name="webhook_empty">Belum ada webhook. Tambahkan webhook pertama Anda untuk mulai menerima notifikasi pembayaran.</string>
+    <string name="webhook_success_count">%d berhasil</string>
+    <string name="webhook_failure_count">%d gagal</string>
+
+    <!-- Activity Log -->
+    <string name="activity_title">Log Aktivitas</string>
+    <string name="activity_empty">Belum ada log aktivitas</string>
+    <string name="activity_clear">Hapus Semua Log</string>
+    <string name="activity_clear_confirm">Yakin ingin menghapus semua log aktivitas?</string>
+    <string name="activity_status_success">Berhasil</string>
+    <string name="activity_status_failed">Gagal</string>
+    <string name="activity_status_skipped">Dilewati</string>
+    <string name="activity_status_no_match">Tidak cocok</string>
+    <string name="activity_detail">Detail Aktivitas</string>
+    <string name="activity_amount">Nominal</string>
+    <string name="activity_source">Sumber</string>
+    <string name="activity_webhook">Webhook</string>
+    <string name="activity_response">Response</string>
+    <string name="activity_error">Error</string>
+    <string name="activity_time">Waktu</string>
+    <string name="activity_notification">Notifikasi</string>
+
+    <!-- Monitored Apps -->
+    <string name="apps_title">Aplikasi Terpantau</string>
+    <string name="apps_subtitle">Pilih aplikasi pembayaran yang ingin dipantau</string>
+    <string name="apps_category_ewallet">E-Wallet</string>
+    <string name="apps_category_bank">Bank</string>
+    <string name="apps_category_other">Lainnya</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_notification_access">Akses Notifikasi</string>
+    <string name="settings_notification_desc">PayHook memerlukan izin untuk membaca notifikasi pembayaran</string>
+    <string name="settings_notification_granted">Akses diberikan</string>
+    <string name="settings_notification_denied">Akses belum diberikan</string>
+    <string name="settings_about">Tentang PayHook</string>
+    <string name="settings_version">Versi %s</string>
+    <string name="settings_how_it_works">Cara Kerja</string>
+    <string name="settings_unique_amount">Nominal Unik</string>
+    <string name="settings_security">Keamanan</string>
+    <string name="settings_auto_delete_logs">Hapus Log Otomatis</string>
+    <string name="settings_auto_delete_desc">Log lebih dari 30 hari akan dihapus otomatis</string>
+
+    <!-- How It Works -->
+    <string name="how_title">Cara Kerja PayHook</string>
+    <string name="how_step1_title">1. Terima Pembayaran</string>
+    <string name="how_step1_desc">Pelanggan transfer ke rekening bank atau e-wallet Anda melalui QRIS, transfer bank, atau e-wallet.</string>
+    <string name="how_step2_title">2. Notifikasi Terdeteksi</string>
+    <string name="how_step2_desc">PayHook membaca notifikasi dari aplikasi bank/e-wallet Anda dan mengekstrak nominal pembayaran.</string>
+    <string name="how_step3_title">3. Webhook Dikirim</string>
+    <string name="how_step3_desc">Data pembayaran dikirim ke server Anda melalui webhook. Server Anda bisa langsung mengkonfirmasi pembayaran secara otomatis.</string>
+
+    <!-- Unique Amount -->
+    <string name="unique_title">Apa itu Nominal Unik?</string>
+    <string name="unique_desc">Nominal unik adalah teknik menambahkan angka kecil (Rp 1–999) ke total pembayaran agar setiap transaksi memiliki nominal yang berbeda.\n\nContoh:\n• Paket Basic Rp 100.000 → Rp 100.347\n• Paket Premium Rp 250.000 → Rp 250.812\n\nDengan nominal unik, server Anda bisa mencocokkan pembayaran masuk dengan invoice yang benar secara otomatis, karena setiap invoice memiliki nominal yang berbeda.\n\nIni adalah cara yang digunakan payment gateway untuk mencocokkan pembayaran tanpa perlu kode referensi.</string>
+
+    <!-- Security -->
+    <string name="security_title">Keamanan PayHook</string>
+    <string name="security_desc">PayHook dirancang dengan keamanan sebagai prioritas:\n\n🔒 Data Lokal\nSemua data disimpan di SQLite lokal di perangkat Anda. Tidak ada data yang dikirim ke server PayHook.\n\n🔑 Token Aman\nSetiap webhook menggunakan token autentikasi yang di-generate secara kriptografis.\n\n📱 Tanpa Cloud\nPayHook tidak memiliki server backend. Semua proses berjalan di perangkat Anda.\n\n🛡️ Izin Minimal\nPayHook hanya memerlukan izin membaca notifikasi. Tidak ada izin lain yang diminta.</string>
+
+    <!-- Common -->
+    <string name="btn_save">Simpan</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_delete">Hapus</string>
+    <string name="btn_confirm">Konfirmasi</string>
+    <string name="btn_close">Tutup</string>
+    <string name="btn_copy">Salin</string>
+    <string name="btn_copied">Disalin!</string>
+    <string name="btn_yes">Ya</string>
+    <string name="btn_no">Tidak</string>
+    <string name="loading">Memuat...</string>
+    <string name="error_generic">Terjadi kesalahan</string>
+    <string name="error_url_invalid">URL tidak valid</string>
+    <string name="error_name_required">Nama wajib diisi</string>
+    <string name="error_url_required">URL wajib diisi</string>
+</resources>
