@@ -178,7 +178,7 @@ fun SettingsScreen(
             SettingsMenuItem(
                 icon = Icons.Default.List,
                 title = "Skenario & FAQ",
-                subtitle = "9 skenario pembayaran & jawaban umum",
+                subtitle = "10 skenario pembayaran & 8 FAQ",
                 onClick = onNavigateToScenarios
             )
 

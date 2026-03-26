@@ -12,6 +12,9 @@ import okhttp3.OkHttpClient
 import okhttp3.Request
 import okhttp3.RequestBody.Companion.toRequestBody
 import org.json.JSONObject
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 import java.util.concurrent.TimeUnit
 
 /**
@@ -38,6 +41,7 @@ class WebhookSender {
         val notificationTitle: String,
         val notificationText: String,
         val timestamp: Long = System.currentTimeMillis(),
+        val reference: String = "",
     )
 
     data class WebhookResult(
@@ -100,13 +104,20 @@ class WebhookSender {
     }
 
     private fun buildJsonPayload(payload: WebhookPayload): JSONObject {
+        val dateFormat = SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.getDefault())
+        val formattedTimestamp = dateFormat.format(Date(payload.timestamp))
+        val reference = payload.reference.ifBlank {
+            "PH-${payload.timestamp}"
+        }
+
         return JSONObject().apply {
             put("amount", payload.amount)
             put("source", payload.source)
+            put("reference", reference)
+            put("timestamp", formattedTimestamp)
             put("package_name", payload.packageName)
             put("notification_title", payload.notificationTitle)
             put("notification_text", payload.notificationText)
-            put("timestamp", payload.timestamp)
             put("sent_by", "PayHook")
         }
     }

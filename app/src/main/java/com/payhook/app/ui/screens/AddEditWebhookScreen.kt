@@ -264,9 +264,9 @@ fun AddEditWebhookScreen(
                             )
                             val result = sender.send(config, payload)
                             testResult = if (result.success) {
-                                "✅ Berhasil! Response: ${result.responseCode}"
+                                "✅ Berhasil! Response: ${result.responseCode}\n${result.responseBody}"
                             } else {
-                                "❌ Gagal: ${result.errorMessage}"
+                                "❌ Gagal: ${result.errorMessage}\n${result.responseBody}"
                             }
                             isTesting = false
                         }
